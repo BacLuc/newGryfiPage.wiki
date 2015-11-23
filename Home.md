@@ -72,7 +72,7 @@ $CONFIG = array(
 );
 ```
 ## usage after installation
-the page is now up and running. In the Backup you got is a default User admin with a default pass keines. If a concrete User is added to a group named owncloud, he is automatically added as concrete user. the owncloud login routine is modified that it also checks the concrete credentials for a username/password match.
+the page is now up and running. In the Backup you got is a default User admin with a default pass password. If a concrete User is added to a group named owncloud, he is automatically added as concrete user. the owncloud login routine is modified that it also checks the concrete credentials for a username/password match.
 
 To add a new CRUD Interface Block type, copy the folder 
 /concrete5.7.3.1/application/blocks/example_extend_basic_table into
