@@ -3,7 +3,7 @@
 1. requirements: apache2, php5, mysql
 2. clone the project to your webroot
 3. create a new database
-4. run gryfenberg(2).sql
+4. run setup.sql
 5. adapt the config files:
 
 newGryfiPage/concrete5.7.3.1/application/config/database.php:
