@@ -74,18 +74,7 @@ $CONFIG = array(
 ## usage after installation
 the page is now up and running. In the Backup you got is a default User admin with a default pass password. If a concrete User is added to a group named owncloud, he is automatically added as concrete user. the owncloud login routine is modified that it also checks the concrete credentials for a username/password match.
 
-To add a new CRUD Interface Block type, copy the folder 
-/concrete5.7.3.1/application/blocks/example_extend_basic_table into
-/concrete5.7.3.1/application/ (rename it)
 
-Then edit the db.xml File, add the table(s) and columns you need.
-Change the Namespace of the Controller. (it's a ps4 namespace after blocks, so ->
-application/blocks/my_new_table_block -> Application\Block\MyNewTableBlock)
-edit the constructor that the table(s) and column(s) you want are used. Edit the getBlockType() and getBlockTypeDescription Functions.
-if you want to add or remove a possible action, override the getActions() Function.
-
-When you finished your Block, login to concrete5.
-Go to Blocktypes and install your new block. You can use it now as a normal block. 
 
 
 
