@@ -61,7 +61,7 @@ $CONFIG = array(
 		'datadirectory' => '{pathToYourProject}/owncloud/data',
 		'overwrite.cli.url' => '{webpath to your owncloud folder}',
 		'dbtype' => 'mysql',
-		'version' => '8.0.2.0',
+		'version' => 'version' => '8.2.2.2', //or your version
 		'dbname' => '{dbname}',
 		'dbhost' => '{dbhost}',
 		'dbtableprefix' => 'oc_',
@@ -73,9 +73,4 @@ $CONFIG = array(
 ```
 ## usage after installation
 the page is now up and running. In the Backup you got is a default User admin with a default pass password. If a concrete User is added to a group named owncloud, he is automatically added as concrete user. the owncloud login routine is modified that it also checks the concrete credentials for a username/password match.
-
-
-
-
-
-    ``
+It's the environment for my other Projects, most important: [https://github.com/BacLuc/basic_table_package](https://github.com/BacLuc/basic_table_package), which is a package for concrete5 to make basic crud functionality easy
